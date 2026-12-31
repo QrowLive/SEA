@@ -1,226 +1,200 @@
 <!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080d14">
-  <meta name="description" content="Shooter Entre Amis (SEA) : un hero shooter multijoueur indépendant pensé pour les combats en équipe. Découvrez les héros, les modes de jeu et l'avancement du projet.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="SEA — Shooter Entre Amis">
-  <meta property="og:description" content="Un hero shooter indépendant où chaque rôle compte. Projet en développement.">
-  <meta property="og:locale" content="fr_FR">
-  <meta property="og:url" content="https://qrowlive.github.io/SEA/">
-  <meta name="color-scheme" content="dark">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="css/styles.css?v=20261115-portraits-v2">
-  <title>SEA — Shooter Entre Amis | Hero shooter indépendant</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sovalyr</title>
+<meta name="description" content="Sovalyr, le studio de jeux de Nils. Premier jeu : Pas Vu, Pas Pris, un cache-cache de robots en 1 contre 1, gratuit, pour iPhone et iPad. En préparation : Prototype_03.">
+<meta name="theme-color" content="#070a12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sovalyr">
+<meta property="og:title" content="Sovalyr">
+<meta property="og:description" content="Pas Vu, Pas Pris : un cache-cache de robots en 1 contre 1, pour iPhone et iPad.">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" href="img/icone.png">
+<link rel="apple-touch-icon" href="img/icone.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#contenu">Aller au contenu</a>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="ambient-glow" aria-hidden="true"></div>
+<a class="skip" href="#jeu">Aller au contenu</a>
 
-  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 17 12-12M7 5h10v10"/></symbol>
-    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol>
-    <symbol id="i-turret" viewBox="0 0 24 24"><path d="M7 8h10l2 6H5l2-6Zm5-5v5M8 14l-2 7m10-7 2 7M4 11H1m22 0h-3"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4Z"/><path d="m8.5 12 2.3 2.3 4.7-5"/></symbol>
-    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="3" width="13" height="17" rx="2"/><path d="M7 7 4.5 8A2 2 0 0 0 3 10v10a2 2 0 0 0 2 2h10M13.5 8.5 16 11l-2.5 2.5L11 11l2.5-2.5Z"/></symbol>
-    <symbol id="i-bow" viewBox="0 0 24 24"><path d="M6 2c9 4 9 16 0 20M6 2v20m0-10h15m-4-4 4 4-4 4"/></symbol>
-    <symbol id="i-drone" viewBox="0 0 24 24"><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 10 5 6m10 4 4-4M9 14l-4 4m10-4 4 4"/><circle cx="4" cy="5" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="4" cy="19" r="2"/><circle cx="20" cy="19" r="2"/></symbol>
-    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 22V3m0 1c7-5 8 5 15 0v12c-7 5-8-5-15 0"/></symbol>
-    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="19" r="2"/><circle cx="19" cy="5" r="2"/><path d="M7 19h5a4 4 0 0 0 0-8h-1a4 4 0 0 1 0-8h6"/></symbol>
-    <symbol id="i-zones" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="12" cy="12" r="5"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol>
-    <symbol id="i-swords" viewBox="0 0 24 24"><path d="m3 3 7 7m4 4 7 7M2 2l5 1 14 14-4 4L3 7 2 2Zm19 0-7 7m-4 4-7 7"/></symbol>
-    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 21v-2a6 6 0 0 1 12 0v2M14 15a5 5 0 0 1 8 4v2"/></symbol>
-    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
-  </svg>
+<header>
+  <a class="brand" href="#haut" aria-label="Sovalyr, haut de page"><img src="img/logo-petit.png" alt="" width="56" height="56"><span>Sovalyr</span></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <div class="menu" id="menu">
+    <nav class="tabs" aria-label="Les jeux">
+      <div class="tab">
+        <button type="button" id="onglet-1" aria-expanded="false" aria-controls="panneau-1"><span>Pas Vu, Pas Pris<small>En cours de test</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="fold" id="panneau-1" role="region" aria-labelledby="onglet-1"><div><a href="#jeu">Présentation</a><a href="#robots">Les robots</a><a href="#manches">Les manches</a><a href="#outils">Les outils</a><a href="#ecrans">Les écrans</a></div></div>
+      </div>
+      <div class="tab">
+        <button type="button" id="onglet-2" aria-expanded="false" aria-controls="panneau-2"><span>Prototype_03<small>En préparation, nom temporaire</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="fold" id="panneau-2" role="region" aria-labelledby="onglet-2"><div><a href="#prototype-03">Présentation</a><a href="#images">Les images</a><a href="#modes">Les modes de jeu</a><a href="#commandes">Les commandes</a></div></div>
+      </div>
+    </nav>
+    <a class="news-menu" href="#actualites">Actualités</a>
+  </div>
+</header>
+<div class="top"><a class="news" href="#actualites">Actualités</a><a class="solo" href="#suivre">Suivre</a></div>
+<div class="veil" hidden></div>
 
-  <header class="site-header" id="haut">
-    <div class="container header-inner">
-      <a class="brand" href="#haut" aria-label="SEA, retour en haut">
-        <img class="brand-mark" src="assets/sea-mark.svg" alt="" width="42" height="42">
-        <span class="brand-type"><strong>SEA</strong><small>SHOOTER ENTRE AMIS</small></span>
-      </a>
-      <nav class="nav" id="nav-principale" aria-label="Navigation principale">
-        <a href="#jeu">LE JEU</a>
-        <a href="#heros">LES HÉROS</a>
-        <a href="#modes">MODES</a>
-        <a href="#developpement">DÉVELOPPEMENT</a>
-        <a href="#projets">PROJETS</a>
-      </nav>
-      <div class="header-side">
-        <span class="status-pill"><span class="status-dot"></span> EN DÉVELOPPEMENT</span>
-        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="nav-principale" aria-expanded="false"><svg class="icon menu-icon"><use href="#i-menu"></use></svg><svg class="icon close-icon"><use href="#i-close"></use></svg></button>
+<main id="haut">
+  <section class="hero">
+    <img class="mark" src="img/logo.png" alt="Logo Sovalyr" width="900" height="900">
+    <h1>Sovalyr</h1>
+    <p class="lead">Studio de jeux indépendant, créé par Nils.</p>
+  </section>
+
+  <section class="game" id="jeu">
+    <div class="intro">
+      <h2>Pas Vu, Pas Pris</h2>
+      <div>
+        <p class="lead">Un cache-cache de robots en 1 contre 1, pour iPhone et iPad. L’un dérobe des outils, l’autre dirige les gardiens.</p>
+        <div class="store" role="img" aria-label="Télécharger sur l’App Store : pas encore disponible">
+          <svg viewBox="0 0 24 24"><path d="M12 4v11m-5-4.500 5 5 5-5M5 20h14"/></svg><span><small>Télécharger sur</small>l’App Store</span><b>Pas encore disponible</b>
+        </div>
       </div>
     </div>
-  </header>
+    <video class="wide" src="video/jeu.mp4" poster="video/jeu.jpg" muted loop playsinline preload="metadata" aria-label="Le Roboboule emporte un marteau magnétique"></video>
+    <dl class="facts">
+      <div><dt>Joueurs</dt><dd>Seul contre l’ordinateur, en ligne ou sur le même Wi‑Fi</dd></div>
+      <div><dt>Prix</dt><dd>Gratuit</dd></div>
+      <div><dt>État</dt><dd>En cours de test, date de sortie à venir</dd></div>
+    </dl>
+  </section>
 
-  <main id="contenu">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-layout">
-        <div class="hero-content">
-          <div class="eyebrow"><span class="eyebrow-line"></span> HERO SHOOTER MULTIJOUEUR <span class="small-diamond">◆</span> PROJET INDÉPENDANT</div>
-          <h1 id="hero-title" class="hero-title"><span>SHOOTER</span><span>ENTRE</span><span class="gradient-word">AMIS<span class="period">.</span></span></h1>
-          <p class="hero-lead">Des héros uniques. Des stratégies collectives. <strong>Une seule équipe.</strong></p>
-          <p class="hero-copy">SEA est un FPS multijoueur indépendant où les rôles se complètent, la mobilité ouvre de nouvelles possibilités et la victoire se construit ensemble. Blaze et Myranda ont déjà franchi des tests de gameplay ; les autres héros continuent d’être conçus.</p>
-          <div class="hero-actions">
-            <a href="#jeu" class="btn btn-primary">DÉCOUVRIR LE JEU <svg class="icon"><use href="#i-arrow"></use></svg></a>
-            <a href="#heros" class="btn btn-outline">VOIR LES HÉROS <svg class="icon"><use href="#i-arrow-up"></use></svg></a>
-          </div>
-          <div class="hero-footnote"><span class="hero-mini-square"></span> DÉVELOPPÉ SOUS UNITY <span class="tiny-sep">/</span> AUCUNE DATE DE SORTIE ANNONCÉE</div>
-        </div>
-        <div class="hero-art" aria-label="Illustration conceptuelle d'un affrontement tactique 3 contre 3 dans une arène futuriste" role="img">
-          <div class="art-top"><span><span class="signal-dot"></span> SEA / TACTICAL VIEW</span><span>3V3 / 001</span></div>
-          <div class="arena-frame">
-            <svg class="arena-svg" viewBox="0 0 750 640" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-              <defs>
-                <linearGradient id="arenaFloor" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#152536"/><stop offset=".6" stop-color="#101a29"/><stop offset="1" stop-color="#0b1320"/></linearGradient>
-                <linearGradient id="routeGradient" x1="0" x2="1"><stop stop-color="#48e8f2"/><stop offset="1" stop-color="#c5f8ff"/></linearGradient>
-                <linearGradient id="accentBlock" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1e5365"/><stop offset="1" stop-color="#123044"/></linearGradient>
-                <pattern id="floorGrid" width="38" height="38" patternUnits="userSpaceOnUse" patternTransform="matrix(0.93 0.36 -0.93 0.36 0 0)"><path d="M38 0H0V38" fill="none" stroke="#8ed5e8" stroke-opacity=".13" stroke-width="1"/></pattern>
-                <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
-              </defs>
-              <g class="arena-platform">
-                <path d="M90 235 380 77 672 239 385 408Z" fill="#060c15" opacity=".8" transform="translate(0 92)"/>
-                <path d="M90 235 380 77 672 239 385 408 90 235v42l295 174 287-170v-42L385 408 90 235" fill="#07121e" stroke="#3c7484" stroke-opacity=".4"/>
-                <path d="M90 235 380 77 672 239 385 408Z" fill="url(#arenaFloor)" stroke="#4ac4df" stroke-opacity=".44" stroke-width="2"/>
-                <path d="M90 235 380 77 672 239 385 408Z" fill="url(#floorGrid)" opacity=".8"/>
-                <path d="M125 240 380 100 635 242 385 385Z" fill="none" stroke="#65a0ae" stroke-opacity=".2" stroke-width="2" stroke-dasharray="6 10"/>
-                <g class="building">
-                  <path d="M240 213 311 174 369 207 298 246Z" fill="#2e5e6b"/><path d="M240 213 298 246v44l-58-33Z" fill="#102736"/><path d="M298 246 369 207v44l-71 39Z" fill="#183949"/>
-                  <path d="M240 213 311 174 369 207 298 246Z" fill="url(#accentBlock)" stroke="#79c9d8" stroke-opacity=".6"/><path d="m267 213 42-23 33 19-42 22Z" fill="none" stroke="#77ddec" stroke-opacity=".55"/>
-                </g>
-                <g class="building">
-                  <path d="M398 165 469 125 520 154 450 193Z" fill="#2d5369"/><path d="M398 165 450 193v82l-52-30Z" fill="#132a3d"/><path d="M450 193 520 154v82l-70 39Z" fill="#1e4151"/>
-                  <path d="M398 165 469 125 520 154 450 193Z" fill="url(#accentBlock)" stroke="#79c9d8" stroke-opacity=".5"/>
-                  <path d="M408 203v31m16-21v30m43-42v54m19-64v53" stroke="#4ac4df" stroke-opacity=".25" stroke-width="2"/>
-                </g>
-                <g class="building">
-                  <path d="M475 294 547 253 599 283 528 325Z" fill="#214a59"/><path d="M475 294 528 325v43l-53-31Z" fill="#112c39"/><path d="M528 325 599 283v45l-71 40Z" fill="#1a3b4b"/>
-                  <path d="M475 294 547 253 599 283 528 325Z" fill="url(#accentBlock)" stroke="#79c9d8" stroke-opacity=".55"/>
-                </g>
-                <g class="building">
-                  <path d="M180 279 233 250 276 275 223 304Z" fill="#245261"/><path d="M180 279 223 304v34l-43-24Z" fill="#102a3a"/><path d="M223 304 276 275v33l-53 30Z" fill="#153647"/><path d="M180 279 233 250 276 275 223 304Z" fill="url(#accentBlock)" stroke="#79c9d8" stroke-opacity=".5"/>
-                </g>
-                <path d="M141 257 187 231m406-18 40 22M360 382l26 13" stroke="#5be3f3" stroke-opacity=".5" stroke-width="2"/>
-              </g>
-              <!-- Vue tactique 3v3 : 3 unités cyan contre 3 unités magenta -->
-              <g fill="none" stroke-width="2.5" stroke-linecap="round" opacity=".7">
-                <path d="M218 311 306 262 348 342" stroke="#6ae9f6" stroke-dasharray="8 9"/>
-                <path d="M456 210 526 256 463 327" stroke="#db8fd7" stroke-dasharray="8 9"/>
-                <path d="M306 262 456 210M348 342 463 327" stroke="#a5b8d3" stroke-opacity=".35" stroke-dasharray="4 12"/>
-              </g>
-              <g transform="translate(218 311)"><circle r="23" fill="#51e1ef" fill-opacity=".10" stroke="#62ecf5" stroke-opacity=".7"/><circle r="11" fill="#081e2b" stroke="#79f1fa" stroke-width="3"/><circle r="4" fill="#79f1fa"/></g>
-              <g transform="translate(306 262)"><circle r="23" fill="#51e1ef" fill-opacity=".10" stroke="#62ecf5" stroke-opacity=".7"/><circle r="11" fill="#081e2b" stroke="#79f1fa" stroke-width="3"/><circle r="4" fill="#79f1fa"/></g>
-              <g transform="translate(348 342)"><circle r="23" fill="#51e1ef" fill-opacity=".10" stroke="#62ecf5" stroke-opacity=".7"/><circle r="11" fill="#081e2b" stroke="#79f1fa" stroke-width="3"/><circle r="4" fill="#79f1fa"/></g>
-              <g transform="translate(456 210)"><circle r="23" fill="#d782cd" fill-opacity=".12" stroke="#e39cda" stroke-opacity=".7"/><circle r="11" fill="#291627" stroke="#ec9de2" stroke-width="3"/><circle r="4" fill="#ec9de2"/></g>
-              <g transform="translate(526 256)"><circle r="23" fill="#d782cd" fill-opacity=".12" stroke="#e39cda" stroke-opacity=".7"/><circle r="11" fill="#291627" stroke="#ec9de2" stroke-width="3"/><circle r="4" fill="#ec9de2"/></g>
-              <g transform="translate(463 327)"><circle r="23" fill="#d782cd" fill-opacity=".12" stroke="#e39cda" stroke-opacity=".7"/><circle r="11" fill="#291627" stroke="#ec9de2" stroke-width="3"/><circle r="4" fill="#ec9de2"/></g>
-              <g transform="translate(391 285)"><circle r="31" fill="#0c1b29" fill-opacity=".92" stroke="#b4d7e4" stroke-opacity=".75"/><path d="M-12 0h24M0-12v24" stroke="#b4d7e4" stroke-opacity=".7" stroke-width="2"/><circle r="4" fill="#eefbff"/></g>
-              <g fill="#d8ffff" font-family="Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="2"><text x="164" y="364" fill="#79f1fa">ALPHA / 03</text><text x="484" y="185" fill="#ec9de2">BRAVO / 03</text><text x="368" y="393">3V3</text></g>
-              <g stroke="#5c9cae" stroke-opacity=".43" fill="none"><path d="M88 140h95m-95 0v20M615 400h55v-25"/><circle cx="88" cy="140" r="4"/><circle cx="670" cy="375" r="4"/></g>
-            </svg>
-            <div class="arena-number" aria-hidden="true">03<span> / 03</span></div>
-            <div class="art-overlay art-overlay-one"><span class="overlay-tag">MODE PRINCIPAL</span><strong>COMBAT 3V3</strong><span>ALPHA / 03 VS BRAVO / 03</span></div>
-            <div class="art-overlay art-overlay-two"><span class="radar-dot"></span><div><strong>COORDINATION</strong><span>UNITÉS EN POSITION</span></div></div>
-            <div class="visual-ruler" aria-hidden="true"><span>00</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
-          </div>
-          <div class="art-bottom"><span>ARÈNE 3V3 / REPRÉSENTATION CONCEPTUELLE</span><span class="art-bottom-right"><span class="mini-led"></span> SYSTÈME EN CONSTRUCTION</span></div>
-        </div>
+  <section id="robots">
+    <h2>Deux rôles, deux façons de jouer</h2>
+    <div class="roles">
+      <article class="cyan">
+        <div class="stage"><video id="v-robo" src="video/teleportation.mp4" poster="video/teleportation.jpg" muted loop playsinline preload="metadata"></video></div>
+        <h3>Le Roboboule</h3>
+        <p>Petit et rapide, il traverse le labyrinthe pour ramener les outils à son camp. Au troisième coup reçu, la manche est finie.</p>
+        <div class="picks" data-for="v-robo">
+        <button type="button" aria-pressed="true" data-clip="teleportation" data-text="Il disparaît et réapparaît six mètres plus loin. S’il porte un outil, l’outil reste sur place.">Téléportation</button>
+        <button type="button" aria-pressed="false" data-clip="diversion" data-text="Il tire un projectile bruyant. Les Roulyies les plus proches vont voir ce qui se passe.">Diversion</button>
+        <button type="button" aria-pressed="false" data-clip="furtif" data-text="Dans une zone furtive, les Roulyies ne le voient plus.">Zone furtive</button>
       </div>
-      <div class="container hero-bottom"><span>SCROLL POUR EXPLORER</span><div class="scroll-line" aria-hidden="true"></div><span>01 — 06</span></div>
-    </section>
-
-    <section class="metrics-band" aria-label="Quelques repères sur SEA">
-      <div class="container metrics-grid">
-        <div class="metric"><strong>3<span>v</span>3</strong><small>COMBATS EN ÉQUIPE VISÉS</small></div>
-        <div class="metric"><strong>05</strong><small>MODES DE JEU ENVISAGÉS</small></div>
-        <div class="metric"><strong>05</strong><small>HÉROS PRÉSENTÉS</small></div>
-        <div class="metric"><strong>01</strong><small>UN PROJET INDÉPENDANT</small></div>
+        <p class="say" aria-live="polite">Il disparaît et réapparaît six mètres plus loin. S’il porte un outil, l’outil reste sur place.</p>
+      </article>
+      <article class="pink">
+        <div class="stage"><video id="v-roul" src="video/cherche.mp4" poster="video/cherche.jpg" muted loop playsinline preload="metadata"></video></div>
+        <h3>Les Roulyies</h3>
+        <p>Trois gardiens dirigés depuis une carte, en traçant leurs trajets au doigt. Un radar et trois drones les aident à trouver leur cible.</p>
+        <div class="picks" data-for="v-roul">
+        <button type="button" aria-pressed="true" data-clip="cherche" data-text="Quand il perd sa cible, un Roulyie fouille autour du dernier endroit où il l’a vue.">Recherche</button>
+        <button type="button" aria-pressed="false" data-clip="poursuite" data-text="Dès qu’il repère le Roboboule, il sursaute, puis fonce : en poursuite, il est plus rapide que lui.">Poursuite</button>
+        <button type="button" aria-pressed="false" data-clip="coup" data-text="S’il est assez près, il frappe d’un grand coup de clé.">Frappe</button>
+        <button type="button" aria-pressed="false" data-clip="goudron" data-text="Un missile laisse une flaque de goudron : le Roboboule glisse dedans.">Goudron</button>
       </div>
-    </section>
+        <p class="say" aria-live="polite">Quand il perd sa cible, un Roulyie fouille autour du dernier endroit où il l’a vue.</p>
+      </article>
+    </div>
+  </section>
 
-    <section class="section intro-section" id="jeu" aria-labelledby="jeu-title">
-      <div class="container">
-        <div class="section-heading two-col-heading">
-          <div><p class="section-kicker"><span>01 /</span> LE CONCEPT</p><h2 id="jeu-title">LE JEU CHANGE.<br><em>L'ÉQUIPE FAIT LA DIFFÉRENCE.</em></h2></div>
-          <p class="section-intro">Dans SEA, chaque héros apporte une façon différente de jouer. Le but : faire fonctionner des capacités complémentaires, inventer des trajectoires et gagner ensemble.</p>
-        </div>
-        <div class="principles">
-          <article class="principle"><div class="principle-top"><span>01</span><svg class="icon"><use href="#i-team"></use></svg></div><h3>JOUER COLLECTIF</h3><p>Défense, soutien, dégâts ou reconnaissance : chaque rôle devient une pièce du plan.</p></article>
-          <article class="principle"><div class="principle-top"><span>02</span><svg class="icon"><use href="#i-route"></use></svg></div><h3>BOUGER LIBREMENT</h3><p>Grappin, téléportation, glissades et déplacements avancés selon les capacités de chaque héros.</p></article>
-          <article class="principle"><div class="principle-top"><span>03</span><svg class="icon"><use href="#i-target"></use></svg></div><h3>CRÉER SA STRATÉGIE</h3><p>Combinaisons de cartes, tourelles et outils tactiques : des possibilités à maîtriser en équipe.</p></article>
-        </div>
+  <section id="manches">
+    <h2>Quatre manches, rôles inversés</h2>
+    <p class="lead">Trois minutes par manche. Celui qui a le plus de points dans son camp à la fin gagne.</p>
+    <div class="rounds" role="img" aria-label="Exemple : tu joues le Roboboule aux manches 1 et 3, les Roulyies aux manches 2 et 4. Ton adversaire joue l’inverse.">
+      <div><b>Manche 1</b><i class="c"></i><span>Toi : Roboboule</span></div>
+      <div><b>Manche 2</b><i class="p"></i><span>Toi : Roulyies</span></div>
+      <div><b>Manche 3</b><i class="c"></i><span>Toi : Roboboule</span></div>
+      <div><b>Manche 4</b><i class="p"></i><span>Toi : Roulyies</span></div>
+    </div>
+  </section>
+
+  <section id="outils">
+    <h2>Douze outils à dérober</h2>
+    <p class="lead">Dix petits et deux gros, placés au hasard à chaque partie. Plus l’outil est lourd, plus le Roboboule ralentit.</p>
+    <div class="grid">
+      <figure><video src="video/cle.mp4" poster="video/cle.jpg" muted loop playsinline preload="none"></video><figcaption>Clé<span>1 point</span></figcaption></figure>
+      <figure><video src="video/tourne-boulon.mp4" poster="video/tourne-boulon.jpg" muted loop playsinline preload="none"></video><figcaption>Tourne-boulon<span>1 point</span></figcaption></figure>
+      <figure><video src="video/gant.mp4" poster="video/gant.jpg" muted loop playsinline preload="none"></video><figcaption>Gant de soudure<span>3 points</span></figcaption></figure>
+      <figure><video src="video/marteau.mp4" poster="video/marteau.jpg" muted loop playsinline preload="none"></video><figcaption>Marteau magnétique<span>3 points</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="screens" id="ecrans">
+    <div>
+      <h2>Pensé pour l’écran vertical</h2>
+      <p class="lead">Tout se joue au doigt, sur iPhone et iPad.</p>
+    </div>
+    <div class="phones">
+      <img src="img/menu.jpg" alt="Menu principal du jeu" loading="lazy" width="508" height="1100">
+      <img src="img/personnalisation.jpg" alt="Écran de personnalisation des robots" loading="lazy" width="508" height="1100">
+      <img src="img/victoire.jpg" alt="Écran de victoire en fin de partie" loading="lazy" width="508" height="1100">
+    </div>
+  </section>
+
+  <section class="game proto" id="prototype-03">
+    <div class="intro">
+      <h2>Prototype_03</h2>
+      <p class="lead">Un jeu de tir en équipe à la première personne (FPS), pour iPhone et iPad. Chaque personnage a ses propres armes et compétences.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Joueurs</dt><dd>À plusieurs, avec des bots pour compléter les équipes</dd></div>
+      <div><dt>Nom</dt><dd>Temporaire</dd></div>
+      <div><dt>État</dt><dd>En préparation, tout peut encore changer</dd></div>
+    </dl>
+    <h3 id="images">Premières images</h3>
+    <p class="lead">Décors et personnages sont provisoires. Pour l’instant, le travail porte sur les mécaniques de jeu.</p>
+    <div class="shots">
+      <figure><img src="img/proto-bouclier.jpg" alt="Un personnage avance avec une épée et un bouclier d’énergie" width="720" height="540" loading="lazy"><figcaption>Épée et bouclier</figcaption></figure>
+      <figure><img src="img/proto-combat.jpg" alt="Vue à la première personne : deux personnages se visent, l’arme du joueur au premier plan" width="720" height="540" loading="lazy"><figcaption>Face à face</figcaption></figure>
+      <figure><img src="img/proto-arme.jpg" alt="Vue à la première personne : une arme à viseur devant un décor provisoire" width="720" height="540" loading="lazy"><figcaption>Arme à viseur</figcaption></figure>
+    </div>
+    <h3 id="modes">Les modes de jeu</h3>
+    <div class="modes">
+      <article>
+        <svg viewBox="0 0 480 220" aria-hidden="true"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#00e5ff"/><stop offset=".5" stop-color="#6a5cf0"/><stop offset="1" stop-color="#ff1fd6"/></linearGradient></defs>
+          <path d="M50 160h90c50 0 40-90 95-90h60c50 0 45 80 95 80h40" fill="none" stroke="#1f2738" stroke-width="10" stroke-linecap="round"/>
+          <path d="M50 160h90c50 0 40-90 95-90h20" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/>
+          <rect x="236" y="48" width="58" height="44" rx="12" fill="#f4f6fb"/>
+          <g fill="#00e5ff"><circle cx="214" cy="40" r="8"/><circle cx="222" cy="112" r="8"/></g><g fill="#ff3fdc"><circle cx="352" cy="66" r="8"/><circle cx="368" cy="176" r="8"/><circle cx="404" cy="108" r="8"/></g></svg>
+        <h4>Escorte</h4>
+        <p>Une équipe fait avancer un chariot jusqu’à son arrivée. L’autre l’en empêche.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 480 220" aria-hidden="true"><path d="M160 30h160l70 80-70 80H160l-70-80z" fill="none" stroke="#1f2738" stroke-width="10" stroke-linejoin="round"/>
+          <g fill="#1f2738"><rect x="222" y="60" width="36" height="24" rx="6"/><rect x="222" y="136" width="36" height="24" rx="6"/></g>
+          <g fill="#00e5ff"><circle cx="150" cy="92" r="8"/><circle cx="172" cy="140" r="8"/><circle cx="196" cy="104" r="8"/></g><g fill="#ff3fdc"><circle cx="330" cy="128" r="8"/><circle cx="308" cy="80" r="8"/><circle cx="284" cy="116" r="8"/></g></svg>
+        <h4>Arène</h4>
+        <p>Un affrontement direct, centré sur le combat.</p>
+      </article>
+    </div>
+    <div class="intro controls" id="commandes">
+      <h3>Des commandes à ta main</h3>
+      <p class="lead">Tout se joue au doigt. Chaque bouton peut être déplacé, agrandi ou rendu plus discret, et tes réglages sont gardés.</p>
+    </div>
+  </section>
+
+  <section id="actualites">
+    <h2>Actualités</h2>
+    <div class="majs">
+      <!-- actualites : la plus récente juste en dessous -->
+      <div class="maj" data-maj="Pas Vu, Pas Pris 0.95">
+        <p class="quand"><time datetime="2026-12-31">31 décembre 2026</time>Pas Vu, Pas Pris</p>
+        <div><h3>Version 0.95</h3><ul><li>Le jeu a maintenant du son : musiques, alarme, coups sur le Roboboule et compte à rebours de fin de round</li><li>Roboboule : tu entends les Roulyies et les drones approcher, et la musique baisse quand tu es dans une zone furtive</li><li>Roulyies : une note différente pour chacun, et un son pour le radar, les drones et le goudron</li><li>Un bouton « Réglages » dans le menu principal, pour la qualité graphique et le son</li><li>Les chemins des Roulyies se voient seulement sur la carte, la caméra du haut est plus claire</li></ul></div>
       </div>
-    </section>
-
-    <section class="section heroes-section" id="heros" aria-labelledby="heros-title">
-      <div class="container">
-        <div class="section-heading heroes-heading">
-          <div><p class="section-kicker"><span>02 /</span> LES PERSONNAGES</p><h2 id="heros-title">CHOISIS TON RÔLE.<br><em>MARQUE LA PARTIE.</em></h2></div>
-          <div class="filter-group" role="group" aria-label="Filtrer les héros">
-            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">TOUS <span>05</span></button>
-            <button class="filter-btn" type="button" data-filter="validated" aria-pressed="false">GAMEPLAY VALIDÉ</button>
-            <button class="filter-btn" type="button" data-filter="concept" aria-pressed="false">EN CONCEPTION</button>
-          </div>
-        </div>
-        <div class="hero-grid" id="hero-grid">
-          <article class="character-card blaze" data-status="validated"><div class="card-accent"></div><div class="character-top"><span>01 / INGÉNIEURE</span><span>GAMEPLAY VALIDÉ</span></div><div class="character-illustration"><img class="character-portrait" src="Blaze.webp?v=2" alt="Illustration du personnage Blaze" loading="lazy" decoding="async" onerror="this.hidden=true"><div class="character-orbit orbit-a"></div><div class="character-orbit orbit-b"></div><span class="character-initial">B</span><svg class="icon character-symbol"><use href="#i-turret"></use></svg></div><div class="character-info"><span class="character-eyebrow">CONTRÔLE DU TERRAIN</span><h3>BLAZE</h3><p>Ses tourelles, mines et son grappin transforment chaque espace en terrain tactique.</p><button class="character-link" type="button" data-character="blaze">VOIR LA FICHE <svg class="icon"><use href="#i-arrow-up"></use></svg></button></div></article>
-          <article class="character-card myranda" data-status="validated"><div class="card-accent"></div><div class="character-top"><span>02 / COLOSSE</span><span>GAMEPLAY VALIDÉ</span></div><div class="character-illustration"><img class="character-portrait" src="Myranda.webp?v=2" alt="Illustration du personnage Myranda" loading="lazy" decoding="async" onerror="this.hidden=true"><div class="character-orbit orbit-a"></div><div class="character-orbit orbit-b"></div><span class="character-initial">M</span><svg class="icon character-symbol"><use href="#i-shield"></use></svg></div><div class="character-info"><span class="character-eyebrow">PROTECTION & IMPACT</span><h3>MYRANDA</h3><p>Épée d'énergie, bouclier et intervention : elle encaisse pour mieux riposter.</p><button class="character-link" type="button" data-character="myranda">VOIR LA FICHE <svg class="icon"><use href="#i-arrow-up"></use></svg></button></div></article>
-          <article class="character-card cardistral" data-status="concept"><div class="card-accent"></div><div class="character-top"><span>03 / CARTOMANCIEN</span><span>EN CONCEPTION</span></div><div class="character-illustration"><img class="character-portrait" src="Cardistral.webp?v=2" alt="Illustration du personnage Cardistral" loading="lazy" decoding="async" onerror="this.hidden=true"><div class="character-orbit orbit-a"></div><div class="character-orbit orbit-b"></div><span class="character-initial">C</span><svg class="icon character-symbol"><use href="#i-cards"></use></svg></div><div class="character-info"><span class="character-eyebrow">COMBINAISONS & SOUTIEN</span><h3>CARDISTRAL</h3><p>Il compose ses sorts à partir de cartes pour soutenir, déplacer ou surprendre.</p><button class="character-link" type="button" data-character="cardistral">VOIR LA FICHE <svg class="icon"><use href="#i-arrow-up"></use></svg></button></div></article>
-          <article class="character-card qrow" data-status="concept"><div class="card-accent"></div><div class="character-top"><span>04 / ARCHER</span><span>EN CONCEPTION</span></div><div class="character-illustration"><img class="character-portrait" src="Qrow.webp?v=2" alt="Illustration du personnage Qrow" loading="lazy" decoding="async" onerror="this.hidden=true"><div class="character-orbit orbit-a"></div><div class="character-orbit orbit-b"></div><span class="character-initial">Q</span><svg class="icon character-symbol"><use href="#i-bow"></use></svg></div><div class="character-info"><span class="character-eyebrow">MOBILITÉ & RECONNAISSANCE</span><h3>QROW</h3><p>Furtivité, arc et mobilité extrême : prendre de vitesse ses adversaires.</p><button class="character-link" type="button" data-character="qrow">VOIR LA FICHE <svg class="icon"><use href="#i-arrow-up"></use></svg></button></div></article>
-          <article class="character-card operateur" data-status="concept"><div class="card-accent"></div><div class="character-top"><span>05 / PILOTE DISTANT</span><span>EN CONCEPTION</span></div><div class="character-illustration"><img class="character-portrait" src="Operateur.webp?v=2" alt="Illustration du personnage Opérateur" loading="lazy" decoding="async" onerror="this.hidden=true"><div class="character-orbit orbit-a"></div><div class="character-orbit orbit-b"></div><span class="character-initial">O</span><svg class="icon character-symbol"><use href="#i-drone"></use></svg></div><div class="character-info"><span class="character-eyebrow">MÉKAS & DRONES</span><h3>OPÉRATEUR</h3><p>Absent du champ de bataille, il agit à travers des robots contrôlés à distance.</p><button class="character-link" type="button" data-character="operateur">VOIR LA FICHE <svg class="icon"><use href="#i-arrow-up"></use></svg></button></div></article>
-        </div>
-        <p class="section-note">Portraits et illustrations fournis par le créateur de SEA. La présentation des personnages est harmonisée sans modifier leurs couleurs ni leurs équipements.</p>
+      <div class="maj" data-maj="Pas Vu, Pas Pris 0.86">
+        <p class="quand"><time datetime="2026-12-30">30 décembre 2026</time>Pas Vu, Pas Pris</p>
+        <div><h3>Version 0.86</h3><ul><li>L’aide « Comment jouer » : 5 pages pour comprendre le jeu</li><li>4 nouveaux outils à dérober : tourne-boulon, clé, gant de soudure et marteau magnétique</li><li>L’affichage est adapté à l’iPad</li></ul></div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section modes-section" id="modes" aria-labelledby="modes-title">
-      <div class="container">
-        <div class="section-heading two-col-heading"><div><p class="section-kicker"><span>03 /</span> LES MODES</p><h2 id="modes-title">PLUS D'UNE FAÇON<br><em>DE JOUER ENSEMBLE.</em></h2></div><p class="section-intro">De l'affrontement direct aux objectifs à défendre, SEA est pensé pour diversifier les situations de jeu. Ces modes sont des <strong>objectifs de développement</strong>, pas une liste de modes déjà disponibles.</p></div>
-        <div class="modes-grid">
-          <article class="mode-card featured-mode"><div class="mode-meta"><span>MODE 01 / ÉQUIPES</span><span class="outlined-tag">MODE PRINCIPAL</span></div><svg class="icon mode-icon"><use href="#i-team"></use></svg><h3>COMBAT<br>3V3</h3><p>Trois héros contre trois : des escouades compactes où chaque rôle, chaque déplacement et chaque décision collective comptent.</p><div class="squad-preview" aria-hidden="true"><span>03</span><strong>VS</strong><span>03</span></div></article>
-          <article class="mode-card"><div class="mode-meta"><span>MODE 02 / OBJECTIF</span><span>EN CONCEPTION</span></div><svg class="icon mode-icon"><use href="#i-route"></use></svg><h3>ESCORTE DE CONVOI</h3><p>Accompagner un convoi jusqu'à destination tandis que la défense cherche à le stopper, avec plusieurs secteurs à traverser.</p></article>
-          <article class="mode-card"><div class="mode-meta"><span>MODE 03</span><span>PRÉVU</span></div><svg class="icon mode-icon"><use href="#i-zones"></use></svg><h3>CAPTURE DE POINTS</h3><p>Contester et conserver des zones stratégiques de la carte.</p></article>
-          <article class="mode-card"><div class="mode-meta"><span>MODE 04</span><span>PRÉVU</span></div><svg class="icon mode-icon"><use href="#i-flag"></use></svg><h3>CAPTURE DE DRAPEAU</h3><p>S'infiltrer, récupérer l'objectif adverse et le ramener à son camp.</p></article>
-          <article class="mode-card"><div class="mode-meta"><span>MODE 05</span><span>PRÉVU</span></div><svg class="icon mode-icon"><use href="#i-swords"></use></svg><h3>MATCH À MORT PAR ÉQUIPES</h3><p>Un affrontement collectif centré sur le combat et la synergie des héros.</p></article>
-        </div>
-      </div>
-    </section>
+  <section class="follow" id="suivre">
+    <h2>Suivre Sovalyr</h2>
+    <div class="links">
+      <a href="https://discord.gg/NDGqAzhDJ7" rel="noopener">Discord<span>Rejoindre le serveur</span></a>
+      <a href="https://www.youtube.com/@sovalyr" rel="noopener">YouTube<span>@sovalyr</span></a>
+      <a href="https://www.tiktok.com/@sovalyr" rel="noopener">TikTok<span>@sovalyr</span></a>
+      <a href="https://www.instagram.com/sovalyr.studio/" rel="noopener">Instagram<span>@sovalyr.studio</span></a>
+    </div>
+  </section>
+</main>
 
-    <section class="section development-section" id="developpement" aria-labelledby="developpement-title">
-      <div class="container dev-grid"><div class="dev-left"><p class="section-kicker"><span>04 /</span> JOURNAL DE DÉVELOPPEMENT</p><h2 id="developpement-title">UN JEU<br><em>QUI PREND FORME.</em></h2><p>SEA évolue étape par étape sous Unity. Ce suivi reprend les validations et conceptions communiquées jusqu’au 15 novembre 2026 ; il ne garantit ni disponibilité publique, ni date de sortie.</p><div class="dev-note"><span class="dev-note-light"></span><div><strong>STATUT ACTUEL</strong><span>Prototype indépendant en développement</span></div></div></div>
-        <div class="timeline">
-          <article class="timeline-item"><span class="timeline-node"></span><div class="timeline-top"><span>15 NOVEMBRE 2026 / OPÉRATEUR</span><span class="event-state inprogress">CONCEPTION VALIDÉE</span></div><h3>Mékas : règles de désactivation précisées</h3><p>À zéro PV normaux, le méka passe en désactivation avec une barre distincte de 20 000 PV. Aucun excédent du coup déclencheur ou du groupe d’impacts simultanés ne lui est transféré. Les effets de dégâts sur la durée déjà actifs continuent et leurs nouveaux dégâts peuvent réduire cette barre. Ces règles sont validées en conception ; leur implémentation reste à vérifier.</p></article>
-          <article class="timeline-item"><span class="timeline-node"></span><div class="timeline-top"><span>15 NOVEMBRE 2026 / GAMEPLAY</span><span class="event-state">VALIDÉ EN TEST</span></div><h3>Blaze — niveau 1</h3><p>Ingénieure de l’escouade 07 : lance-grenades, tourelles (dégâts, soins et bouclier), mines, réparation, tablette et grappin. Des campagnes de tests multijoueurs et de non-régression ont été rapportées comme réussies.</p></article>
-          <article class="timeline-item"><span class="timeline-node"></span><div class="timeline-top"><span>15 NOVEMBRE 2026 / GAMEPLAY</span><span class="event-state">VALIDÉ EN TEST</span></div><h3>Myranda — kit validé</h3><p>Épée d’énergie, bouclier frontal, énergie synectique, intervention auprès d’un allié et ultime aérien. Des tests multijoueurs ont validé le kit et ses effets ; l’optimisation reste à évaluer.</p></article>
-          <article class="timeline-item"><span class="timeline-node"></span><div class="timeline-top"><span>INTERFACES & HUD</span><span class="event-state inprogress">INTÉGRATION EN COURS</span></div><h3>Direction artistique SEA 2026</h3><p>Menus et HUD conçus autour d’un univers graphite et bleu nuit, avec accents cyan et magenta. Plusieurs prévisualisations d’interfaces ont été validées ; leur intégration et leur rendu dans Unity restent des étapes distinctes.</p></article>
-          <article class="timeline-item"><span class="timeline-node"></span><div class="timeline-top"><span>MOUVEMENT & CONCEPTION</span><span class="event-state inprogress">EN CONCEPTION</span></div><h3>Mobilité avancée & nouveaux héros</h3><p>Architecture de mouvement configurable prévue pour les héros, dont le wallrun réservé à Qrow à ce stade. Cardistral, Qrow et Opérateur poursuivent leur conception.</p></article>
-          <article class="timeline-item"><span class="timeline-node"></span><div class="timeline-top"><span>CARTES & MODES</span><span class="event-state inprogress">EN PRÉPARATION</span></div><h3>Combat 3v3 & escorte</h3><p>Le format 3 contre 3 guide la conception. Une carte d’escorte de convoi en plusieurs phases est étudiée, mais cette présentation ne constitue pas une annonce de mode publiquement jouable.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section projects-section" id="projets" aria-labelledby="projets-title">
-      <div class="container">
-        <div class="section-heading two-col-heading"><div><p class="section-kicker"><span>05 /</span> AU-DELÀ DE SEA</p><h2 id="projets-title">UN PREMIER JEU.<br><em>D'AUTRES À INVENTER.</em></h2></div><p class="section-intro">Cette vitrine est conçue pour accueillir d'autres jeux à l'avenir, sans avoir à reconstruire tout le site.</p></div>
-        <div class="project-grid">
-          <a class="project-card project-sea" href="#haut"><div class="project-card-top"><span>PROJET 001</span><span>ACTIF</span></div><div class="project-sea-art" aria-hidden="true"><img src="assets/sea-mark.svg" alt="" width="100" height="100"><span>SEA</span></div><div class="project-card-footer"><div><strong>SHOOTER ENTRE AMIS</strong><small>HERO SHOOTER / MULTIJOUEUR</small></div><svg class="icon"><use href="#i-arrow-up"></use></svg></div></a>
-          <div class="project-card project-next"><div class="project-card-top"><span>PROJET 002</span><span>À VENIR</span></div><div class="next-art" aria-hidden="true">+</div><div class="project-card-footer"><div><strong>PROCHAIN UNIVERS</strong><small>AUCUN PROJET ANNONCÉ</small></div><span class="next-suffix">— —</span></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="faq-section" aria-labelledby="faq-title"><div class="container faq-layout"><div><p class="section-kicker"><span>06 /</span> INFOS UTILES</p><h2 id="faq-title">QUESTIONS<br><em>FRÉQUENTES.</em></h2></div><div class="faq-items"><details><summary>Est-ce que SEA est déjà disponible ?<svg class="icon"><use href="#i-chevron"></use></svg></summary><p>Non. SEA est actuellement un prototype en développement. Il n'y a pas encore de date de sortie publique annoncée.</p></details><details><summary>Sur quelles plateformes le jeu sortira-t-il ?<svg class="icon"><use href="#i-chevron"></use></svg></summary><p>SEA est développé avec Unity. Les plateformes de sortie ne sont pas encore confirmées. Des tests techniques sur iPad font partie de l'exploration du projet.</p></details><details><summary>Les capacités des personnages sont-elles définitives ?<svg class="icon"><use href="#i-chevron"></use></svg></summary><p>Non. Même les personnages dont le gameplay a été validé peuvent évoluer après équilibrage et tests. Les autres personnages sont encore en conception.</p></details></div></div></section>
-  </main>
-
-  <footer class="site-footer"><div class="container footer-top"><div><a class="brand footer-brand" href="#haut"><img class="brand-mark" src="assets/sea-mark.svg" alt="" width="42" height="42"><span class="brand-type"><strong>SEA</strong><small>SHOOTER ENTRE AMIS</small></span></a><p>Un projet indépendant. Une idée simple : mieux jouer ensemble.</p></div><a class="back-top" href="#haut">RETOUR EN HAUT <svg class="icon"><use href="#i-arrow-up"></use></svg></a></div><div class="container footer-bottom"><span>© <span id="year">2026</span> SHOOTER ENTRE AMIS</span><span>SITE DE PRÉSENTATION — PROTOTYPE EN DÉVELOPPEMENT</span><span>CRÉÉ POUR LA COMMUNAUTÉ SEA</span></div></footer>
-
-  <dialog class="character-dialog" id="character-dialog" aria-labelledby="dialog-title"><button class="dialog-close" id="dialog-close" aria-label="Fermer la fiche du héros" type="button"><svg class="icon"><use href="#i-close"></use></svg></button><div class="dialog-inner"><p class="section-kicker" id="dialog-category">FICHE HÉROS</p><h2 id="dialog-title"></h2><p class="dialog-status" id="dialog-status"></p><p id="dialog-description"></p><div class="dialog-stats" id="dialog-stats" aria-label="Repères de gameplay"></div><h3>STYLE DE JEU & COMPÉTENCES</h3><ul id="dialog-abilities"></ul><p class="dialog-footnote">Informations de conception susceptibles d'évoluer au fil du développement.</p></div></dialog>
-  <script src="js/main.js?v=20261115-operateur" defer></script>
+<footer><span>© 2026 Sovalyr</span><a href="#haut">Haut de page</a></footer>
+<script src="script.js"></script>
 </body>
 </html>
